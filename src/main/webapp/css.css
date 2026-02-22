@@ -1,0 +1,27 @@
+@charset "UTF-8";
+
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+.contenedor {
+  display: grid;
+  height: 100vh; /* Ocupa toda la pantalla */
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: repeat(4, 1fr); /* Las 4 filas se reparten todo el alto */
+  gap: 10px;
+}
+
+.columnaGrande {
+  grid-column: 3;
+  grid-row: 1 / 5; /* Ocupa desde fila 1 hasta la 4 */
+}
+
+.c1, .c2, .c3, .c4, .c5, .c6, .c7, .c8 {
+    display: flex;           /* Activa flexbox */
+    flex-direction: column;  /* Apila verticalmente */
+    align-items: center;     /* Centra horizontalmente */
+    justify-content: center; /* Centra verticalmente dentro de la altura del div */
+    height: 300px;           
+}
